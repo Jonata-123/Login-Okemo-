@@ -1,82 +1,139 @@
-/* Basic reset */
-* {
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
   margin: 0;
-  padding: 0;
+  font-family: "noto sans", sans-serif;
+}
+
+body * {
   box-sizing: border-box;
 }
 
-/* Body styling */
-body {
-  font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #f7f7f7, #ffffff);
-  min-height: 100vh;
+.main-login {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
 }
 
-/* Login container */
-.login-container {
-  background: #fff;
-  padding: 2.5rem 2rem;
-  border-radius: 12px;
-  box-shadow: 0 8px 32px rgba(60, 60, 120, 0.15);
-  width: 100%;
-  max-width: 350px;
-}
-
-/* Title */
-.login-container h2 {
+.left-login {
+  width: 50vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  margin-bottom: 1.5rem;
-  color: #9bd08e;
 }
 
-/* Input fields */
-.login-container input[type="text"],
-.login-container input[type="password"] {
+.left-login > h1 {
+  font-size: 3vw;
+  color: #000000;
+}
+
+.laft-login-imagen {
+  width: 20vw;
+}
+
+.right-login {
+  width: 50vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-login {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 35px;
+  background-color: #93c58b;
+  border-radius: 20px;
+  box-shadow: 0px 10px 40px #e7e7e756;
+}
+
+.card-login > h1 {
+  color: #000000;
+  font-weight: 700;
+  margin: 0px 0px 20px 0px;
+}
+
+.textfield {
   width: 100%;
-  padding: 0.75rem;
-  margin-bottom: 1rem;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  font-size: 1rem;
-  transition: border 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 10px 0px;
 }
 
-.login-container input[type="text"]:focus,
-.login-container input[type="password"]:focus {
-  border-color: #4e54c8;
-  outline: none;
-}
-
-/* Login button */
-.login-container button {
+.textfield > input {
   width: 100%;
-  padding: 0.75rem;
-  background: #9bd08e;
-  color: #020202;
+  height: 50px;
+  background-color: #000000;
   border: none;
-  border-radius: 6px;
-  font-size: 1rem;
+  border-radius: 10px;
+  padding: 15px;
+  background-color: #ffffff;
+  color: #000000de;
+  font-size: 12pt;
+  box-shadow: 0px 10px 40px #00000056;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.tetxtfield > label {
+  color: #c1f1f1de;
+  margin-bottom: 10px;
+}
+
+.textfield > input::placeholder {
+  color: #00000094;
+}
+
+.btn-login {
+  width: 60%;
+  padding: 16px 0px;
+  margin: 25px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 3px;
+  background-color: #ffffff;
   cursor: pointer;
-  transition: background 0.2s;
+  box-shadow: 0px 10px 40px -12px #00ff8052;
 }
 
-.login-container button:hover {
-  background: #3b3f99;
+@media only screen and (max-width: 950px) {
+  .card-login {
+    width: 85%;
+  }
 }
-
-/* Optional: link styling */
-.login-container a {
-  display: block;
-  text-align: right;
-  margin-top: 0.75rem;
-  color: #4e54c8;
-  text-decoration: none;
-  font-size: 0.95rem;
-}
-
-.login-container a:hover {
-  text-decoration: underline;
+@media only screen and (max-width: 600px) {
+  .main-login {
+    flex-direction: column;
+  }
+  .left-login > h1 {
+    display: none;
+  }
+  .left-login {
+    width: 100%;
+    height: auto;
+  }
+  .right-login {
+    width: 100%;
+    height: auto;
+  }
+  .laft-login-imagen {
+    width: 50vw;
+  }
+  .card-login {
+    width: 50%;
+  }
 }
